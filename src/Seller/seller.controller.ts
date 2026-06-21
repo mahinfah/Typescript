@@ -15,11 +15,7 @@ export class SellerController {
 
     @Get('getSeller')
     getSeller():object{
-        return {
-            message: 'Using get routing seller get successfully',
-            id : 3 ,
-            name : 'Mahin',
-        };
+        return this.sellerService.getSeller();
     }
     
 }
