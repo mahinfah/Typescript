@@ -10,6 +10,14 @@ export class SellerService{
       name : 'Mahin',
     };
   }
+
+  getSeller(): object {
+    return {
+      message: 'Using get routing seller get successfully',
+      id : 1 ,
+      name : 'Mahin',
+    };
+  }
   
 
 }
