@@ -5,7 +5,7 @@ export class SellerService{
 
   createSeller(id: number, name: string): object {
     return {
-      message: 'Seller Created Successfully',
+      message: 'Using post routing seller created successfully',
       id,
       name,
     };
