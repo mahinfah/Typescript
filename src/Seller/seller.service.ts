@@ -20,17 +20,17 @@ export class SellerService{
   }
   getSellerByIdAndName(id: number, name: string): object {
     return {
-      message: 'Using get routing seller get successfully',
+      message: 'Using param for get routing seller ',
       id : id ,
       name : name,
     };
   }
   
-  getSellerByIdAndNameQuery(id: number, name: string): object {
+  getSellerByIdAndNameQuery(productid: number, name: string): object {
     return {
-      message: 'Using get routing seller get successfully',
-      id : id ,
-      name : name,
+      message: 'Using query routing seller get successfully',
+      productid: productid,
+      name: name
     };
   } 
 

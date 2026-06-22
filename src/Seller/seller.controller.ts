@@ -14,14 +14,16 @@ export class SellerController {
     }
     
     @Get('getseller/:id/getname/:name')
-    getSellerByIdAndName(@Param('id') id: number, @Param('name') name: string): object {
+    getSellerByIdAndName(@Param('id') id: number, @Param('name') name: string): object 
+    {
         return this.sellerService.getSellerByIdAndName(id, name);
     }
 
-    @Get('getsellernameandid')
-    getSellerByIdAndNameQuery(@Query('id') id: number, @Query('name') name: string): object {
+    @Get('getproductid')
+    getSellerByIdAndNameQuery(@Query('productid') productid: number, @Query('name') name: string): object
+     {
 
-    return this.sellerService.getSellerByIdAndName(id, name);
+    return this.sellerService.getSellerByIdAndNameQuery(productid, name);
 
 
 }
